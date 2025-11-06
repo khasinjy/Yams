@@ -1,0 +1,48 @@
+🎲 But du jeu :
+
+Obtenir le meilleur score possible en lançant 5 dés jusqu'à 3 fois par tour, et en choisissant une combinaison de score à la fin de chaque tour.
+
+🎮 Déroulement d’un tour :
+
+- Le joueur lance 5 dés.
+
+- Il peut relancer tout ou partie des dés 2 fois maximum.
+
+Après ces lancers (ou plus tôt s’il veut), il choisit une case de score à remplir.
+
+📝 Grille de score (classique Yahtzee)
+🔢 Partie haute (basée sur les chiffres) :
+
+- As (total des 1)
+
+- Deux (total des 2)
+
+- Trois (total des 3)
+
+- Quatre (total des 4)
+
+- Cinq (total des 5)
+
+- Six (total des 6)
+
+👉 Si le total de cette partie dépasse 63, un bonus de 35 points est accordé.
+
+🎯 Partie basse (combinaisons spécifiques) :
+
+- Brelan : 3 dés identiques → somme des 5 dés
+
+- Carré : 4 dés identiques → somme des 5 dés
+
+- Full : 3 dés identiques + 2 autres identiques → 25 points
+
+- Petite suite : 4 dés consécutifs (ex : 1-2-3-4) → 30 points
+
+- Grande suite : 5 dés consécutifs (ex : 2-3-4-5-6) → 40 points
+
+- Yams (Yahtzee) : 5 dés identiques → 50 points
+
+- Chance : n’importe quels dés → somme des 5 dés
+
+🔚 Fin du jeu :
+
+- Une fois toutes les cases remplies (13 tours), on additionne les scores.
